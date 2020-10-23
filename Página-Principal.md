@@ -3,6 +3,14 @@ Con el objetivo de mostrar la aplicación de patrones de software, en este docum
 ##  Contexto del Sistema
 ![](https://github.com/michaelvargas19/Farmaceutica/blob/main/Diagramas/Contexto.jpg?raw=true)
 
+## Vista Lógica
+
+### OverView
+
+El sistema de Ofertas de la farmacéutica está dividido en capas basado en el patrón de arquitectura estructural Layers. El patrón nuclear de la solución es Cliente-Servidor.
+
+https://github.com/michaelvargas19/Farmaceutica/blob/main/Diagramas/OverView.png?raw=true
+
 ### Vista de Desarrollo
 
 
