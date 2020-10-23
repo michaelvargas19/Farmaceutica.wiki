@@ -6,11 +6,11 @@
 
 ![](https://github.com/michaelvargas19/Farmaceutica/blob/main/Diagramas/Componentes.jpeg?raw=true)
 
-En la Ilustración 7  se puede ver el diagrama de componentes del sistema E-Commerce. Este incluye los siguientes componentes:
+En la Ilustración se puede ver el diagrama de componentes del sistema E-Commerce. Este incluye los siguientes componentes:
 
 
 * Portal Despachos
-**Descripción ** Este componente abarca los subcomponentes encargados de la presentación, estructura de datos y controladores de comunicación para presentar la información por medio de un portal web. Consume los servicios web que expone el componente Server Portal Despachos por medio del protocolo http.
+**Descripción** Este componente abarca los subcomponentes encargados de la presentación, estructura de datos y controladores de comunicación para presentar la información por medio de un portal web. Consume los servicios web que expone el componente Server Portal Despachos por medio del protocolo http.
 **Justificación ** Separar la responsabilidad de la presentación del sistema y asegurar que la comunicación entre el cliente y el componente servidor sea segura.
 
 
