@@ -7,7 +7,7 @@ El sistema de Ofertas de la farmacéutica está dividido en capas basado en el p
 ![](https://github.com/michaelvargas19/Farmaceutica/blob/main/Diagramas/OverView.png?raw=true)
 
 
-En la Ilustración 2 se muestran las capas de distribución del sistema de ofertas de la Farmacéutica Javeriana, definidas de la siguiente manera:
+En la Ilustración se muestran las capas de distribución del sistema de ofertas de la Farmacéutica Javeriana, definidas de la siguiente manera:
 * Portal de Ofertas: 
 En esta capa está presente la lógica de presentación del sistema. Adicionalmente se alojan los Servicios Web expuestos para la integración de los sistemas de los proveedores. Se encuentra en la red pública o no militarizada.
 * Integración de Ofertas:
@@ -21,7 +21,7 @@ En esta capa se encuentran las bases de datos de Ofertas y el ERP.
 ## Diagrama de Clases
 
 
-En la Ilustración 3 Diagrama de clases podemos observar los distintos conectores y componentes lógicos con sus respectivos atributos y operaciones para la arquitectura lógica propuesta. A continuación, se describen los componentes:
+En la Ilustración Diagrama de clases podemos observar los distintos conectores y componentes lógicos con sus respectivos atributos y operaciones para la arquitectura lógica propuesta. A continuación, se describen los componentes:
 
 
 ![](https://github.com/michaelvargas19/Farmaceutica/blob/main/Diagramas/Clases.png?raw=true)
