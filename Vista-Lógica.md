@@ -1,8 +1,11 @@
 ## OverView
 
+
 El sistema de Ofertas de la farmacéutica está dividido en capas basado en el patrón de arquitectura estructural Layers. El patrón nuclear de la solución es Cliente-Servidor.
 
+
 ![](https://github.com/michaelvargas19/Farmaceutica/blob/main/Diagramas/OverView.png?raw=true)
+
 
 En la Ilustración 2 se muestran las capas de distribución del sistema de ofertas de la Farmacéutica Javeriana, definidas de la siguiente manera:
 * Portal de Ofertas: 
@@ -17,7 +20,12 @@ En esta capa se encuentran las bases de datos de Ofertas y el ERP.
 
 ## Diagrama de Clases
 
+
+En la Ilustración 3 Diagrama de clases podemos observar los distintos conectores y componentes lógicos con sus respectivos atributos y operaciones para la arquitectura lógica propuesta. A continuación, se describen los componentes:
+
+
 ![](https://github.com/michaelvargas19/Farmaceutica/blob/main/Diagramas/Clases.png?raw=true)
+
 
 * Portal Web: Esta será la capa de presentación para el sistema de ofertas, a través de este, previo registro y autenticación de los usuarios, se accederá a los recursos de oferta y despacho tales como reportes de proveedores, histórico de notificaciones o reportes de despachos.
 * Portal de proveedor: Este componente lógico representa al sistema de los proveedores que lo tienen, a través de este recibirán los eventos de un nuevo despacho y desde el mismo también podrán enviar ofertas de servicio. 
