@@ -37,7 +37,7 @@ El proceso de despacho es indispensable para la operación de la Farmacéutica y
 El usuario propietario de los despachos podrá ver estadísticas acerca del estado de las aplicaciones hechas por todos los proveedores.
 
 
-## Conseciencias
+## Consecuencias
 
 ### Restricciones
 
@@ -52,6 +52,12 @@ El usuario propietario de los despachos podrá ver estadísticas acerca del esta
 * Reutilizar componentes lógicos implementados
 * Incrementar la diversificación de proveedores
 
+
+## Trades Off
+
+* Se gana _Reusabilidad_ al aprovechar los componentes desarrollados para atender solicitudes de la capa de presentación y de los sistemas de proveedores externos. Por esto mismo se pierde _Mantenimiento_ ya que los cambios deben hacerse en cascada
+* Con la aplicación de SOA para la integración con los sistemas de proveedores externos se gana _Interoperabilidad_, pero se pierde _Seguridad_ al exponer puntos de entrada directamente en internet
+* La _Autenticidad_ de los usuarios y la _Confidencialidad_ de la información se obtiene con la autenticación requerida para consumir los recursos  y acceder al sistema, pero se pierde _Desempeño_ al invertir tiempo en la validación de las políticas de seguridad
 
 
 ## Vista Lógica
