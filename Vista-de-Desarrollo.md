@@ -19,10 +19,11 @@ En la Ilustración 7  se puede ver el diagrama de componentes del sistema E-Comm
 **Justificación ** Atender las peticiones de forma que centraliza la lógica de negocio para la gestión del proceso de despacho.
 
 
-* ES Proveedores
-** Descripción ** Este componente es encargado de gestionar las peticiones B2B mediante protocolos SOAP y HTTP con los proveedores. El componente expondrá un servicio tipo Entidad el cual brindará como principales capacidades recibir la notificación de servicios y precios, y cotizaciones a los despachos publicados. 
+** ES Proveedores**
+* Descripción 
+Este componente es encargado de gestionar las peticiones B2B mediante protocolos SOAP y HTTP con los proveedores. El componente expondrá un servicio tipo Entidad el cual brindará como principales capacidades recibir la notificación de servicios y precios, y cotizaciones a los despachos publicados. 
 Mediante la notificación de servicios que brinda el proveedor, adicionalmente realiza la suscripción a las categorías de despachos a los cuales espera recibir notificaciones para que posteriormente el proveedor notifique sus cotizaciones.
-** Justificación ** Desacoplar y centralizar la lógica relacionada a la recepción de información B2B con los proveedores. Adicionalmente habilitar 2 protocolos que operan como canales de recepción de mensajes de proveedores.
+* Justificación ** Desacoplar y centralizar la lógica relacionada a la recepción de información B2B con los proveedores. Adicionalmente habilitar 2 protocolos que operan como canales de recepción de mensajes de proveedores.
 
 
 * US Notificaciones
