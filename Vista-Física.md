@@ -1,6 +1,6 @@
 ## Diagrama de Despliegue
 
-
+![](https://github.com/michaelvargas19/Farmaceutica/blob/main/Diagramas/Despliegue.png?raw=true)
 
 
 **Enrutamiento**
