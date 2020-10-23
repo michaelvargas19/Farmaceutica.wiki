@@ -2,7 +2,7 @@
 
 El sistema de Ofertas de la farmacéutica está dividido en capas basado en el patrón de arquitectura estructural Layers. El patrón nuclear de la solución es Cliente-Servidor.
 
-[]!(https://github.com/michaelvargas19/Farmaceutica/blob/main/Diagramas/OverView.png?raw=true)
+![](https://github.com/michaelvargas19/Farmaceutica/blob/main/Diagramas/OverView.png?raw=true)
 
 En la Ilustración 2 se muestran las capas de distribución del sistema de ofertas de la Farmacéutica Javeriana, definidas de la siguiente manera:
 * Portal de Ofertas: 
