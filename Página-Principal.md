@@ -5,12 +5,11 @@ Con el objetivo de mostrar la aplicación de patrones de software, en este docum
 
 ## Vista Lógica
 
-### OverView
 
-El sistema de Ofertas de la farmacéutica está dividido en capas basado en el patrón de arquitectura estructural Layers. El patrón nuclear de la solución es Cliente-Servidor.
+## Vista de Procesos
 
-![](https://github.com/michaelvargas19/Farmaceutica/blob/main/Diagramas/OverView.png?raw=true)
+## Vista de Desarrollo
 
-### Vista de Desarrollo
+## Vista Física
 
 
