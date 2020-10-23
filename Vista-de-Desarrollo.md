@@ -1,8 +1,11 @@
 ## Diagrama de Paquetes
 
+
 ![](https://github.com/michaelvargas19/Farmaceutica/blob/main/Diagramas/Paquetes.png?raw=true)
 
+
 ## Diagrama de Componentes
+
 
 ![](https://github.com/michaelvargas19/Farmaceutica/blob/main/Diagramas/Componentes.jpeg?raw=true)
 
