@@ -70,5 +70,6 @@ El usuario propietario de los despachos podrá ver estadísticas acerca del esta
 ## Vista Física
 
 
+[Vista Lógica](https://github.com/michaelvargas19/Farmaceutica/wiki/Vista-L%C3%B3gica)
 
 
