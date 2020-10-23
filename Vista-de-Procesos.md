@@ -15,4 +15,4 @@ En este proceso el cliente consulta los servicios del catálogo y selecciona uno
 * Ofertas de despacho
 Es el proceso que ejecuta un proveedor para hacer una oferta de prestación de servicio a un despacho disponible. El proceso puede ser efectuado de forma B2C por el portal web y B2B por integración de sistemas.
 
-La caja negara llamada Proceso Externo representa el sistema externo del proveedor que se integra con el sistema de ofertas de la Farmacéutica Javeriana.
+_La caja negara llamada Proceso Externo representa el sistema externo del proveedor que se integra con el sistema de ofertas de la Farmacéutica Javeriana._
